@@ -1,0 +1,8 @@
+*.e
+*.e-s*
+*.o
+*.so
+*.a
+*.log
+__pycache__/
+results/*
